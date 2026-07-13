@@ -1,0 +1,21 @@
+# ninja log v6
+3	107	8056490101653395	raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-mkdir	2b578d2b29b90f34
+3	107	8056490101653395	C:/Users/HP/Desktop/Code/cpp/DSA/Cosmic_Sandbox/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-mkdir	2b578d2b29b90f34
+108	9637	8056490197052809	raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-download	b28d5badff64739c
+108	9637	8056490197052809	C:/Users/HP/Desktop/Code/cpp/DSA/Cosmic_Sandbox/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-download	b28d5badff64739c
+9674	9778	8056490198463356	raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-update	7c69883ecc4554ad
+9674	9778	8056490198463356	C:/Users/HP/Desktop/Code/cpp/DSA/Cosmic_Sandbox/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-update	7c69883ecc4554ad
+9779	9880	8056490199424815	raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-patch	3ee616712fc938bb
+9779	9880	8056490199424815	C:/Users/HP/Desktop/Code/cpp/DSA/Cosmic_Sandbox/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-patch	3ee616712fc938bb
+9880	9996	8056490200634460	raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-configure	4c2ff916988a125c
+9880	9996	8056490200634460	C:/Users/HP/Desktop/Code/cpp/DSA/Cosmic_Sandbox/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-configure	4c2ff916988a125c
+9997	10094	8056490201633747	raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-build	7ec258ef5b642b3f
+9997	10094	8056490201633747	C:/Users/HP/Desktop/Code/cpp/DSA/Cosmic_Sandbox/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-build	7ec258ef5b642b3f
+10094	10193	8056490202592461	raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-install	74be4554bbf08fc2
+10094	10193	8056490202592461	C:/Users/HP/Desktop/Code/cpp/DSA/Cosmic_Sandbox/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-install	74be4554bbf08fc2
+10193	10431	8056490204958189	raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-test	5424a4f701ff7906
+10193	10431	8056490204958189	C:/Users/HP/Desktop/Code/cpp/DSA/Cosmic_Sandbox/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-test	5424a4f701ff7906
+10432	10582	8056490206464704	CMakeFiles/raylib-populate-complete	7ac4d00319e42ead
+10432	10582	8056490206464704	raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-done	7ac4d00319e42ead
+10432	10582	8056490206464704	C:/Users/HP/Desktop/Code/cpp/DSA/Cosmic_Sandbox/build/_deps/raylib-subbuild/CMakeFiles/raylib-populate-complete	7ac4d00319e42ead
+10432	10582	8056490206464704	C:/Users/HP/Desktop/Code/cpp/DSA/Cosmic_Sandbox/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/raylib-populate-done	7ac4d00319e42ead

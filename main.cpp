@@ -1,5 +1,6 @@
 #include <iostream>
-#include <Math.h>
+#include <cmath>
+#include "raylib.h"
 
 // Spatial indexing
 struct area_t
@@ -22,7 +23,7 @@ struct node
     double velocity[3];
     double acceleration[3];
     int temp;
-    int color[4];
+    Color color;
 };
 
 struct field
@@ -33,7 +34,7 @@ struct field
     bool oscilating;
     double oscilation_range; // strength is the midddle value
     double direction;
-    int color[4];
+    Color color;
 };
 
 // Math+Physics engine
@@ -44,30 +45,36 @@ namespace render
 {
     namespace projCons
     {
-        double fov = 10;
-        int w = 600;
-        int h = 600;
+        static const int w = 600;
+        static const int h = 600;
+
+        static const int fps = 60;
+
+        static const double fov = 10;
     };
     struct screen_obj_t
     {
         int x;
         int y;
     };
-    void initialize();
+
+    void init();
     screen_obj_t translate(double x, double y, double z);
-    void rasterize();
+    void render(int x, int y);
 }
 // User interraction
 void get_input(); // not sure? how much interraction??
 
 int main()
 {
-    double x = 0.1;
-    double y = -0.3;
-    double z = 100;
+    double x = 0.5;
+    double y = 0.5;
+    double z = 20.0;
+
     render::screen_obj_t projection;
     projection = render::translate(x, y, z);
-    std::cout << "Translated X: " << projection.x << "\t|\tTranslated Y: " << projection.y << std::endl;
+    render::init();
+    render::render(projection.x, projection.y);
 }
 
 render::screen_obj_t render::translate(double x_raw, double y_raw, double z)
@@ -82,4 +89,26 @@ render::screen_obj_t render::translate(double x_raw, double y_raw, double z)
     int y = static_cast<int>((y_proc + 1.0) / 2.0 * render::projCons::h);
 
     return {x, y};
+}
+
+void render::init()
+{
+    InitWindow(projCons::w, projCons::h, "render");
+    SetTargetFPS(projCons::fps);
+
+    SetWindowState(FLAG_WINDOW_TOPMOST);
+    ClearWindowState(FLAG_WINDOW_TOPMOST);
+
+    SetExitKey(KEY_NULL);
+}
+void render::render(int x, int y)
+{
+    while (!WindowShouldClose())
+    {
+        BeginDrawing();
+
+        ClearBackground(BLACK);
+        DrawCircle(x, y, 5, RED);
+        EndDrawing();
+    }
 }
